@@ -1,0 +1,6 @@
+invoice_no,amount,vendor,date,currency
+INV-1001,500.00,ACME LIMITED,2025-01-10,USD
+INV-1002,120.00,Blue Tech,2025-01-10,USD
+INV-1003,260.00,Neo Supply,2025-01-15,USD
+INV-1004,180.00,Pixel Company,2025-02-01,USD
+INV-2000,49.90,Green Mart,2025-01-26,USD
